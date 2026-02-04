@@ -1,0 +1,16 @@
+[
+    [
+        {
+            "id": "1",
+            "username": "boss",
+            "password": "123",
+            "role": "superadmin"
+        }
+    ],
+    {
+        "id": "9b338446-aabf-4eff-9415-d0ba6cfc52f2",
+        "username": "yangi_admin_jonibek",
+        "password": "password777",
+        "role": "admin"
+    }
+]
